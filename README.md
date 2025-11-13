@@ -50,7 +50,7 @@ pip install opencv-python
 Navigate to your workspace root (e.g., camera_test) and build the package:
 
 ```bash
-cd ~/Desktop/code/ros2_code/camera_test/
+cd ~/ros2_to_run_camera
 colcon build --packages-select py_image_processor
 ```
 
@@ -68,7 +68,7 @@ You will need 3 separate terminals to run the full pipeline.
 
 ### Terminal 1: Start the Camera
 Starts the driver and publishes to /image_raw.
-
+This is start your camera, you need your camera name
 ```bash
 source /opt/ros/jazzy/setup.bash
 ros2 run v4l2_camera v4l2_camera_node
@@ -82,7 +82,7 @@ now create a new terminal
 Subscribes to /image_raw, detects edges, and publishes to /image_edges.
 
 ```bash
-cd ~/Desktop/code/ros2_code/camera_test/
+cd ~/ros2_to_run_camera
 source install/setup.bash
 ros2 run py_image_processor edge_detector
 ```
@@ -94,7 +94,7 @@ now create a new terminal
 Subscribes to /image_edges and saves a snapshot every 5 seconds.
 
 ```bash
-cd ~/Desktop/code/ros2_code/camera_test/
+cd ~/ros2_to_run_camera
 source install/setup.bash
 ros2 run py_image_processor image_saver
 ```
@@ -106,7 +106,7 @@ The processed images are saved automatically in a folder named image_captures_fo
 Path: 
 
 ```bash
-.../camera_test/image_captures_folder/
+.../ros2_to_run_camera/image_captures_folder/
 ```
 
 Format: edge_image_0000.png, edge_image_0001.png, etc.

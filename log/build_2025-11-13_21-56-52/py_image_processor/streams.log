@@ -1,0 +1,28 @@
+[1.134s] Invoking command in '/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/src/py_image_processor': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_image_processor build --build-base /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/build install --record /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/install.log --single-version-externally-managed install_data
+[1.455s] running egg_info
+[1.483s] writing ../../build/py_image_processor/py_image_processor.egg-info/PKG-INFO
+[1.483s] writing dependency_links to ../../build/py_image_processor/py_image_processor.egg-info/dependency_links.txt
+[1.483s] writing entry points to ../../build/py_image_processor/py_image_processor.egg-info/entry_points.txt
+[1.483s] writing requirements to ../../build/py_image_processor/py_image_processor.egg-info/requires.txt
+[1.484s] writing top-level names to ../../build/py_image_processor/py_image_processor.egg-info/top_level.txt
+[1.539s] reading manifest file '../../build/py_image_processor/py_image_processor.egg-info/SOURCES.txt'
+[1.540s] writing manifest file '../../build/py_image_processor/py_image_processor.egg-info/SOURCES.txt'
+[1.540s] running build
+[1.540s] running build_py
+[1.540s] copying py_image_processor/edge_detector_node.py -> /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/build/lib/py_image_processor
+[1.540s] copying py_image_processor/image_saver_node.py -> /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/build/lib/py_image_processor
+[1.541s] running install
+[1.547s] running install_lib
+[1.575s] copying /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/build/lib/py_image_processor/edge_detector_node.py -> /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor
+[1.575s] copying /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/build/lib/py_image_processor/image_saver_node.py -> /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor
+[1.576s] byte-compiling /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor/edge_detector_node.py to edge_detector_node.cpython-312.pyc
+[1.577s] byte-compiling /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor/image_saver_node.py to image_saver_node.cpython-312.pyc
+[1.578s] running install_data
+[1.578s] running install_egg_info
+[1.608s] removing '/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor-0.0.0-py3.12.egg-info' (and everything under it)
+[1.608s] Copying ../../build/py_image_processor/py_image_processor.egg-info to /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor-0.0.0-py3.12.egg-info
+[1.610s] running install_scripts
+[1.782s] Installing edge_detector script to /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/py_image_processor
+[1.783s] Installing image_saver script to /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/py_image_processor
+[1.783s] writing list of installed files to '/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/install.log'
+[1.806s] Invoked command in '/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/src/py_image_processor' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_image_processor build --build-base /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/build install --record /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/install.log --single-version-externally-managed install_data

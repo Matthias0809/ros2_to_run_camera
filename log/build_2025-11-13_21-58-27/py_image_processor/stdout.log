@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/py_image_processor/py_image_processor.egg-info/PKG-INFO
+writing dependency_links to ../../build/py_image_processor/py_image_processor.egg-info/dependency_links.txt
+writing entry points to ../../build/py_image_processor/py_image_processor.egg-info/entry_points.txt
+writing requirements to ../../build/py_image_processor/py_image_processor.egg-info/requires.txt
+writing top-level names to ../../build/py_image_processor/py_image_processor.egg-info/top_level.txt
+reading manifest file '../../build/py_image_processor/py_image_processor.egg-info/SOURCES.txt'
+writing manifest file '../../build/py_image_processor/py_image_processor.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/py_image_processor/py_image_processor.egg-info to /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/python3.12/site-packages/py_image_processor-0.0.0-py3.12.egg-info
+running install_scripts
+Installing edge_detector script to /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/py_image_processor
+Installing image_saver script to /home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/install/py_image_processor/lib/py_image_processor
+writing list of installed files to '/home/matthias/Desktop/code/ros2_code/ros2_to_run_camera/build/py_image_processor/install.log'
