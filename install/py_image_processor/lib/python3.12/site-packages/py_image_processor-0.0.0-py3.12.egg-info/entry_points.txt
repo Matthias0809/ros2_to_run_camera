@@ -1,0 +1,3 @@
+[console_scripts]
+edge_detector = py_image_processor.edge_detector_node:main
+image_saver = py_image_processor.image_saver_node:main
